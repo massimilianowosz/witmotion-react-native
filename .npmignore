@@ -1,0 +1,6 @@
+# Do not publish source and config
+src/
+node_modules/
+tsconfig.json
+.gitignore
+npm-debug.log

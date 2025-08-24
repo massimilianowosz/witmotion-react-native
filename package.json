@@ -1,0 +1,38 @@
+{
+  "name": "witmotion-react-native",
+  "version": "1.0.0",
+  "description": "React Native SDK for WitMotion BLE IMU sensors (WT901, WT901BLECL, etc.)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/massimilianowosz/witmotion-react-native.git"
+  },
+  "keywords": [
+    "react-native",
+    "witmotion",
+    "imu",
+    "ble",
+    "sensor",
+    "motion",
+    "sdk"
+  ],
+  "author": "Massimiliano Wosz",
+  "license": "MIT",
+  "scripts": {
+    "build": "npx tsc",
+    "prepare": "npm run build"
+    },
+  "peerDependencies": {
+    "react-native": ">=0.70",
+    "react-native-ble-plx": "^2.0.3"
+  },
+  "dependencies": {
+    "base64-js": "^1.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/react-native": "^0.72.8",
+    "typescript": "^5.9.2"
+  }
+}
